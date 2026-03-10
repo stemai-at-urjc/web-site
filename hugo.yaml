@@ -1,0 +1,22 @@
+baseURL: http://10.100.12.175:1313
+locale: es
+title: Grupo de innovación Docente STEM-AI @ URJC
+theme: ["PaperMod"]
+params:
+    defaultTheme: auto
+    disableThemeToggle: false
+    math: true
+    disableSpecial1stPost: true
+languages:
+    es:
+        label: "Español"
+        weight: 1
+        menu:
+            main:
+                - name: Inicio
+                  url: ""
+                  weight: 1
+                
+                - name: Sobre el grupo
+                  url: about
+                  weight: 2
