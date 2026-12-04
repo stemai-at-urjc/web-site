@@ -20,3 +20,6 @@ languages:
                 - name: Sobre el grupo
                   url: about
                   weight: 2
+caches:
+    images:
+        dir: :cacheDir/images
