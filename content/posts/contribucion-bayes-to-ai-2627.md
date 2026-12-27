@@ -4,7 +4,6 @@ title: Práctica de Innovación Docente "Del Teorema de Bayes a la Inteligencia 
 date: 2026-12-23
 # description: Prueba 
 ShowBreadCrumbs: false
-draft: true
 ---
 
 Los días 18 y 22 de diciembre tuvieron lugar, en la asignatura de Matemáticas III de la titulación en Ciencias Experimentales, dos sesiones lectivas cuyo objetivo fue vincular el conocimiento adquirido sobre el **Teorema de Bayes** y la **probabilidad condicionada** con algunos de los desarrollos actuales de la Inteligencia Artificial, en particular con las **redes neuronales artificiales**.
